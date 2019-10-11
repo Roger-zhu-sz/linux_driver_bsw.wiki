@@ -1,0 +1,5 @@
+Test on SAMAD2 X PLAINED
+
+I2C: sda1/scl1
+
+INT:PD18
