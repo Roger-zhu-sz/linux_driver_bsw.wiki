@@ -11,10 +11,10 @@ mchp_bsw@4a {
      interrupt-parent = <&pioA>;
      interrupts = <114 0x0>;
      pinctrl-names = "default";
-     pinctrl-0 = <&pinctrl_mxt_irq>;
+     pinctrl-0 = <&pinctrl_bsw_irq>;
 }
 
-pinctrl_mxt_irq: pinctrl_mxt_irq{
+pinctrl_bsw_irq: pinctrl_bsw_irq{
         pinmux = <PIN_PD18__GPIO>;
         bias-pull-up;
         input-debounce = <1>;
